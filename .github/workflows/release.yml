@@ -1,8 +1,8 @@
-name: Publish Minecraft 26.3 release
+name: Publish Minecraft 26.4 release
 
 on:
   push:
-    tags: ['mc26.3*']
+    tags: ['mc26.4*']
 
 permissions:
   contents: write
@@ -27,6 +27,6 @@ jobs:
           RELEASE_TAG: ${{ github.ref_name }}
         run: >-
           gh release create "$RELEASE_TAG" --verify-tag
-          --title "WRN BattlePass – Minecraft 26.3"
-          --notes-file .github/release-notes-mc26.3.md --latest
+          --title "WRN BattlePass – Minecraft 26.4"
+          --notes-file .github/release-notes-mc26.4.md --latest
           target/wrnpass-1.0.jar target/SHA256SUMS
