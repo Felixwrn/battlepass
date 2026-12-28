@@ -1,7 +1,7 @@
 name: wrnpass
 main: de.wrn.battlepass.Main
 version: 1.0
-api-version: '26.3'
+api-version: '26.4'
 commands:
   bp:
     description: BattlePass öffnen
